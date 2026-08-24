@@ -1,0 +1,11 @@
+body{margin:0;background:#05070f;color:white;font-family:Arial;overflow-x:hidden}
+nav{padding:20px 40px;font-weight:bold;letter-spacing:3px;background:#0a0e1f}
+nav span{color:#00f5ff;font-size:12px;margin-left:10px}
+.hero{text-align:center;padding:100px 20px;background:radial-gradient(circle at center,#1a0b3a,#05070f)}
+.glitch{font-size:55px;text-shadow:0 0 10px #00f5ff,0 0 20px #ff00ff;animation:glow 2s infinite}
+.hero p{color:#aaa;max-width:500px;margin:20px auto}
+button{padding:12px 30px;background:linear-gradient(90deg,#00f5ff,#a100f2);border:none;color:white;border-radius:25px;cursor:pointer}
+.cards{display:flex;gap:20px;justify-content:center;padding:50px;flex-wrap:wrap}
+.card{background:#10152b;border:1px solid #00f5ff55;padding:25px;width:250px;border-radius:15px;box-shadow:0 0 15px #00f5ff22}
+@keyframes glow{0%,100%{opacity:1}50%{opacity:0.8}}
+@media(max-width:600px){.glitch{font-size:32px}}
